@@ -1,0 +1,52 @@
+.login-button{
+  display: flex;
+  justify-content: end;
+  margin: 10px;
+   cursor: pointer;
+}
+
+.logo{
+  display:flex;
+  justify-content: center;
+}
+
+.menu-list{
+  display: flex;
+  list-style-type: none;
+  
+}
+.menu-list li{
+  padding: 10px;
+}
+
+.menu-area{
+  display: flex;
+  justify-content: center;
+  position: relative;
+  
+}
+
+.search{
+  border: none;
+  border-bottom: 1px solid grey;
+  
+}
+
+.search-area{
+  position: absolute;
+  right:0; 
+ 
+}
+
+.card-area{
+  width: 300px;
+}
+
+.card-padding{
+  padding: 15px;
+}
+
+.card-area:hover{
+   transform: scale(1.1);
+    z-index: 1;
+}

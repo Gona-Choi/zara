@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react"
 import React from 'react'
 import ProductCard from "../component/ProductCard"
+import "bootstrap/dist/css/bootstrap.min.css";
 import { Container, Row, Col } from "react-bootstrap";
 
 
@@ -22,7 +23,7 @@ const ProductAll = () => {
         <Container>
         <Row className="card-padding">
             {productList.map((item)=>(
-                <Col lg={3}>
+                <Col md={3} sm={12}>
                     <ProductCard item={item}/>
                 </Col>
             ))}

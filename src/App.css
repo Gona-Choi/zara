@@ -39,14 +39,33 @@
 }
 
 .card-area{
-  width: 300px;
+  border:none !important;
+  margin-bottom: 30px;
+  cursor: pointer;
+  width: 100%;
 }
 
-.card-padding{
-  padding: 15px;
+.product-img{
+   width: 100%;
+  height: 420px;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 10px;
 }
 
 .card-area:hover{
    transform: scale(1.1);
     z-index: 1;
+}
+
+@media screen and (max-width: 63rem) {
+  .hide {
+    visibility:visible;
+  }
+  .menu-list {
+    display: none;
+  }
+  .search-area{
+    display: none;
+  }
 }

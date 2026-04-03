@@ -8,6 +8,7 @@
 .logo{
   display:flex;
   justify-content: center;
+  cursor: pointer;
 }
 
 .menu-list{
@@ -58,6 +59,15 @@
     z-index: 1;
 }
 
+.product-img{
+  display:flex;
+  justify-content: end;
+}
+
+.hide{
+  visibility: hidden;
+}
+
 @media screen and (max-width: 63rem) {
   .hide {
     visibility:visible;
@@ -68,4 +78,43 @@
   .search-area{
     display: none;
   }
+}
+
+.side-menu{
+  height: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: gray;
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding-top: 60px;
+  z-index: 2;
+}
+.side-menu-list{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+}
+
+.side-menu-list button{
+ border: none;
+ cursor: pointer;
+ margin: 5px;
+ width: 120px;
+}
+
+  
+
+
+
+.closebtn{
+  position: absolute;
+  top: 0;
+  right: 25px;
+  font-size: 36px;
+  border: none;
+  background: none;
+  cursor: pointer;
 }

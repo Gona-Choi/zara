@@ -1,4 +1,5 @@
 import React ,{ useState }from 'react'
+import { Container } from 'react-bootstrap'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faUser } from '@fortawesome/free-regular-svg-icons';
 import {faMagnifyingGlass, faBars} from '@fortawesome/free-solid-svg-icons'
@@ -21,7 +22,7 @@ const Navbar = ({authenticate,setAuthenticate}) => {
     const goToHome=()=>{navigate('/')}
     
   return (
-    <div>
+    <Container>
         <div className='login-button'>
         {authenticate ? (
             <div onClick={() => setAuthenticate(false)}>
@@ -47,7 +48,7 @@ const Navbar = ({authenticate,setAuthenticate}) => {
 
             <div className="side-menu-list">
                 {menuList.map((menu) => (
-                    <button>{menu}</button>
+                    <button className='side-menu-button'>{menu}</button>
                 ))}
             </div>
         </div>
@@ -66,7 +67,7 @@ const Navbar = ({authenticate,setAuthenticate}) => {
                 onKeyDown={(event)=>search(event)}/>
             </div>
         </div>
-    </div>
+    </Container>
   )
 }
 

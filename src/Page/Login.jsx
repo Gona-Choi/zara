@@ -8,14 +8,13 @@ import { useNavigate } from 'react-router';
 const Login = ({setAuthenticate}) => {
     const navigate = useNavigate()
     const goToProductAll =()=>{navigate('/')}
-
     const loginUser =(event)=>{
         event.preventDefault()
         console.log("login user function issue")
         setAuthenticate(true)
         navigate("/")
     }
-
+   
   return (
     <Container>
     <Form onSubmit={(event)=>loginUser(event)}>
@@ -34,7 +33,7 @@ const Login = ({setAuthenticate}) => {
         <Form.Group className="mb-3" controlId="formBasicCheckbox">
             <Form.Check type="checkbox" label="Check me out" />
         </Form.Group>
-        <Button variant="dark" type="submit" >
+        <Button variant="dark" type="submit">
             Submit
         </Button>
     </Form>

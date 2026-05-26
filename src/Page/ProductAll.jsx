@@ -10,9 +10,10 @@ const ProductAll = () => {
     const [productList, setProductList] = useState([])
     const [query, setQuery] = useSearchParams();
     const getProducts=async()=>{
-        let searchQuery=query.get('q') || "";
-        console.log("쿼리값은",searchQuery)
-        let url = `https://my-json-server.typicode.com/Gona-Choi/zara/products?q=${searchQuery}`
+        let searchQuery=query.get('q') 
+        let url = searchQuery
+        ? `https://my-json-server.typicode.com/Gona-Choi/zara/products?q=${searchQuery}`
+        : `https://my-json-server.typicode.com/Gona-Choi/zara/products`
         let response = await fetch(url);
         let data = await response.json();
         setProductList(data)

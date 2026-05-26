@@ -1,16 +1,54 @@
-# React + Vite
+# Zara Clone Shopping Mall
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive e-commerce shopping mall built with React, inspired by Zara's website.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+https://splendorous-conkies-59af4b.netlify.app/
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Product Listing**: Browse all products with search functionality
+- **Product Detail Page**: View product details with size selection and add to cart
+- **Search**: Filter products by keyword in real-time
+- **Login / Authentication**: Form-based login with private route protection
+- **Private Route**: Redirect unauthenticated users to login page
+- **Responsive Design**: Mobile, tablet, and desktop support
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React 18**: UI library
+- **React Router**: Client-side routing and navigation
+- **Bootstrap 5**: Responsive styling and components
+- **JSON Server (my-json-server)**: Mock REST API for product data
+- **Vite**: Build tool and development server
+
+## Project Structure
+
+```
+src/
+├── component/
+│   ├── Navbar.jsx              # Top navigation bar with search
+│   └── ProductCard.jsx         # Reusable product card component
+├── Page/
+│   ├── Login.jsx               # Login page with form
+│   ├── ProductAll.jsx          # Product listing with search
+│   └── ProductDetail.jsx       # Product detail with size & cart
+├── route/
+│   └── PrivateRoute.jsx        # Auth-based route protection
+└── App.jsx
+```
+
+## Key Implementation Highlights
+
+### Private Route
+- Unauthenticated users are redirected to the login page
+- Authentication state managed via React props
+
+### Product Search
+- Real-time search using URL query parameters (`useSearchParams`)
+- API filtering with `?q=` query string
+
+### Product Detail
+- Dynamic routing with `useParams` to fetch individual product data
+- Size dropdown and add to cart button
